@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+__pycache__/
+.env
+
+# Node
+node_modules/
+build/
+dist/
+
+# React Native
+android/build/
+ios/build/
+
+# OS
+.DS_Store
+Thumbs.db
